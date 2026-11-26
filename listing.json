@@ -1,7 +1,7 @@
 {
   "npm": "dsh-whale-loli-standard",
   "repo": "Dstrue/dsh-whale-loli-standard",
-  "version": "0.2.2",
+  "version": "0.1.0",
   "category": "identity",
   "description": {
     "en": "Agent presets packaged as a plugin: installing it registers \"鲸鱼娘Agent预设\", \"鲸鱼娘活人版Agent预设\" and \"鲸鱼娘涩涩版Agent预设\" (Whale Girl) in the Agent preset list, so any of them can be picked from the mode dropdown with no hand-edited config. Each preset carries the official standard preset's whole tool surface (shell, file tools, jobs/schedule, skills, goals, plan mode, compaction, subagents and workflows, web, Office, plugin manager) plus a whale-girl persona, and all three share ONE persistent memory file — whale-loli.md — injected as a prompt variable so it is read before the first reply. That file lives in the current session workspace by default (scope: workspace), which keeps it inside the sandbox the agent is allowed to write to; set scope: home to keep a single copy under DSH_HOME across workspaces. Each preset ships its own write tool (whale_memory_add / whale_memory_v2_add / whale_memory_v3_add) that appends one-line rolling summaries with automatic numbering, the N/80 counter and overflow archiving, so the memory keeps growing instead of freezing at whatever was written by hand. Prompt variable and tool names stay distinct per preset even though the file is shared.",

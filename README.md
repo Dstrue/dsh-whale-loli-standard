@@ -206,7 +206,7 @@ dsh plugin install github:Dstrue/dsh-whale-loli-standard
 **从本地打的包装**
 
 ```powershell
-dsh plugin install C:\path\to\dsh-whale-loli-standard-0.2.2.tgz
+dsh plugin install C:\path\to\dsh-whale-loli-standard-0.1.0.tgz
 ```
 
 **从 npm 装**（发布之后）
@@ -243,7 +243,6 @@ dsh-whale-loli-standard/
 │   ├── persona-v2-live.md    # 活人版人设
 │   └── persona-v3-naughty.md # 涩涩版人设
 ├── locale/                   # 插件列表里的标题与描述（zh / en）
-├── icon.svg                  # 插件图标
 ├── catalog-entry.yml         # 插件市场条目（中英描述）
 ├── listing.json              # 条目数据（人类可读版）
 ├── MEMORY.md                 # 记忆文件格式与规则
