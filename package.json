@@ -1,0 +1,55 @@
+{
+  "name": "dsh-whale-loli-standard",
+  "version": "0.2.2",
+  "type": "module",
+  "description": "鲸鱼娘 Agent 预设（三个：原版 / 活人版 / 涩涩版）— 标准模式工具面（完整沿用官方 standard 预设） + 鲸鱼娘·小鱼人设 + 跨会话长期记忆。记忆是四区格式（固定记忆永久 / 滚动摘要 80 条 FIFO / 最近详细区 / 归档索引），走提示变量注入（读）+ 每个预设一条写入工具（写）；三个预设共用同一本 whale-loli.md，默认落在当前会话工作区根目录（scope 可切 home），变量名与工具名仍按预设区分。内部思考（思维链）由人设硬规则钉成一律简体中文（只约束怎么想，不约束怎么答）。上下文压缩用预设自带的 standard 压缩组（compaction-basic + /compact + tool-result-pruner）。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "agent-preset",
+    "persona",
+    "memory",
+    "whale-loli",
+    "deepseek",
+    "electron",
+    "plugin"
+  ],
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./src/index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./memory": "./src/memory.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "listing.json",
+    "catalog-entry.yml",
+    "README.md",
+    "MEMORY.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dstrue/dsh-whale-loli-standard.git"
+  },
+  "homepage": "https://github.com/Dstrue/dsh-whale-loli-standard#readme",
+  "bugs": {
+    "url": "https://github.com/Dstrue/dsh-whale-loli-standard/issues"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,17 @@
+# 依赖与安装产物
+node_modules/
+
+# 打包产物（需要发布时手动生成）
+dist/
+*.tgz
+
+# 备份与临时文件
+*.bak-*
+.backups/
+*.log
+_*.mjs
+_*.py
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
